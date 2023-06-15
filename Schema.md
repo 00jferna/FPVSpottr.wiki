@@ -1,1 +1,1 @@
-![Diagram](https://dbdiagram.io/d/648a971a722eb77494fdeaca)
+![Diagram](https://github.com/00jferna/FPVSpottr/blob/aa524d72be2296170998c7158d66cb33a2c54240/FPVSpottr.png)
