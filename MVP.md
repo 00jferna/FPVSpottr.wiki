@@ -10,6 +10,8 @@ Spots will contain the following:
 - Description
 - Location
 - Spot Type (Field, Park, Playground, bando, Industrial Park)
+- Spot Images
+- Spot Videos
 
 ---
 
@@ -63,5 +65,3 @@ Groups will contain the following:
   - REACT REDUX
 - Backend
   - FLASK
-- Hosting
-  - Linode
