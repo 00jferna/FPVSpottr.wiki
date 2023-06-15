@@ -2,20 +2,20 @@
 
 ## Spots
 
-**Registered users** can *create, update, read, delete* spots. **Everyone** can *read* spots.
+**Registered users** can _create, update, read, delete_ spots. **Everyone** can _read_ spots.
 
 Spots will contain the following:
 
 - Name
 - Description
 - Location
-- Spot Type (Field, Park, Playground)
+- Spot Type (Field, Park, Playground, bando, Industrial Park)
 
 ---
 
 ## Reviews
 
-**Registered users** can *create, update, read, delete* reviews. **Everyone** can *read* reviews.
+**Registered users** can _create, update, read, delete_ reviews. **Everyone** can _read_ reviews.
 
 Reviews will contain the following:
 
@@ -27,7 +27,7 @@ Reviews will contain the following:
 
 ## Favorites
 
-**Registered users** can *create, update, read, delete* lists of favorite spots. **Everyone** can *read* **public** lists.
+**Registered users** can _create, update, read, delete_ lists of favorite spots. **Everyone** can _read_ **public** lists.
 
 Favorites will contain the following:
 
@@ -39,7 +39,7 @@ Favorites will contain the following:
 
 ## Groups
 
-**Registered users** can *create, update, read, delete* groups. **Everyone** can *read* **public** groups.
+**Registered users** can _create, update, read, delete_ groups. **Everyone** can _read_ **public** groups.
 
 Groups will contain the following:
 
