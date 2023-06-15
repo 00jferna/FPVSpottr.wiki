@@ -8,10 +8,14 @@ Spots will contain the following:
 
 - Name
 - Description
-- Location
-- Spot Type (Field, Park, Playground, bando, Industrial Park)
+- Location (Lat, Long)
+- Address (if available)
+- Spot Type (Field, Park, Playground, Bando, Industrial Park)
 - Spot Images
 - Spot Videos
+- User Visits
+- User Likes
+- User Reviews
 
 ---
 
@@ -23,7 +27,8 @@ Reviews will contain the following:
 
 - User name
 - Date
-- Description
+- Review
+- Flying Type (Racing, Freestyle, Cinematic, Exploring, Tiny Whoop)
 
 ---
 
@@ -35,7 +40,7 @@ Favorites will contain the following:
 
 - Name
 - Description
-- Private/Public
+- Visibility (Private/Public)
 
 ---
 
@@ -47,15 +52,16 @@ Groups will contain the following:
 
 - Name
 - Description
-- Private/Public
+- Visibility (Private/Public)
+- Group Type (Racing, Freestyle, Cinematic, Exploring, Tiny Whoop)
 
 ---
 
 ## Site Features
 
-1. Map to diplay and search for Spots
-2. Search and filter Spots by location, spot type, flying type
-3. Users can upload photos and videos and attach to a Spot
+- Map to diplay and search for Spots
+- Search and filter Spots by location, spot type, flying type
+- Users can upload photos and videos and attach to a Spot
 
 <br>
 
