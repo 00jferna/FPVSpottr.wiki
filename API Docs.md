@@ -1,4 +1,4 @@
-## USER AUTHENTICATION/AUTHORIZATION
+## AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
 
@@ -39,6 +39,8 @@ correct role(s) or permission(s).
     }
     ```
 
+## USER
+
 ### Get the Current User
 
 Returns the information about the current user that is logged in.
@@ -61,10 +63,8 @@ Returns the information about the current user that is logged in.
     {
       "user": {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "pilot",
+        "callsign": "coolbeanns"
       }
     }
     ```
@@ -85,7 +85,7 @@ information.
 
     ```json
     {
-      "email": "john.smith@gmail.com",
+      "username": "pilot",
       "password": "secret password"
     }
     ```
@@ -101,10 +101,8 @@ information.
     {
       "user": {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "pilot",
+        "callsign": "coolbeanns"
       }
     }
     ```
@@ -135,7 +133,7 @@ information.
       "message": "Validation error",
       "statusCode": 400,
       "errors": {
-        "email": "Email is required",
+        "username": "Username is required",
         "password": "Password is required"
       }
     }
@@ -157,10 +155,10 @@ user's information.
 
     ```json
     {
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
-      "password": "secret password"
+      "id": 1,
+      "username": "pilot",
+      "callsign": "coolbeanns",
+      "email": "noone@somewhere.com"
     }
     ```
 
@@ -174,14 +172,13 @@ user's information.
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
+      "username": "pilot",
+      "callsign": "coolbeanns",
       "token": ""
     }
     ```
 
-- Error response: User already exists with the specified email
+- Error response: User already exists with the specified username
 
   - Status Code: 403
   - Headers:
@@ -193,6 +190,7 @@ user's information.
       "message": "User already exists",
       "statusCode": 403,
       "errors": {
+        "username": "User with that username already exists",
         "email": "User with that email already exists"
       }
     }
@@ -211,8 +209,12 @@ user's information.
       "statusCode": 400,
       "errors": {
         "email": "Invalid email",
-        "firstName": "First Name is required",
-        "lastName": "Last Name is required"
+        "username": "Username is required",
+        "callsign": "Callsign is required",
       }
     }
     ```
+
+    ***
+
+    ## Spots

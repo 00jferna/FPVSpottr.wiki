@@ -1,5 +1,3 @@
-# FPVSpottr Features
-
 ## Spots
 
 **Registered users** can _create, update, read, delete_ spots. **Everyone** can _read_ spots.
