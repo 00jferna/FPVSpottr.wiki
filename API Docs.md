@@ -39,7 +39,7 @@ correct role(s) or permission(s).
     }
     ```
 
-## USER
+## USER (_/api/session_)
 
 ### Get the Current User
 
@@ -210,11 +210,34 @@ user's information.
       "errors": {
         "email": "Invalid email",
         "username": "Username is required",
-        "callsign": "Callsign is required",
+        "callsign": "Callsign is required"
       }
     }
     ```
 
     ***
 
-    ## Spots
+## Spots (_/api/spots_)
+
+### Get all Spots
+### Get a Spot by Spot ID
+### Create a new Spot
+### Update a Spot by Spot ID
+### Delete a Spot by Spot ID
+
+## Reviews (_/api/reviews_)
+
+### Get Reviews by Spot ID
+### Get Review by Review ID
+### Create a new Review
+### Update a Review by Review ID
+### Delete a Review by Review ID
+
+## Favorites (_/api/favorites_)
+
+### Get all Favorites
+### Get Favorites by User ID
+### Get Favorite by Favorite ID
+### Create a new Favorite
+### Update a Favorite by Favorite ID
+### Delete a Favorite by Favorite ID

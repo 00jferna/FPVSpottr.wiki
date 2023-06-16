@@ -37,7 +37,6 @@
     - I want to be able to flag favorites lists that which I created as either _public_ or _private_.
   - I want to be able to edit a favorites list that which I created.
   - I want to be able to delete a favorites list that which I created.
-  - I want to be able to "Like" a _public favorites list_.
 
 ## Groups
 
