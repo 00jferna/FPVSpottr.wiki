@@ -32,7 +32,7 @@ Reviews will contain the following:
 
 ---
 
-## Favorites
+## Favorites Lists
 
 **Registered users** can _create, update, read, delete_ lists of favorite spots. **Everyone** can _read_ **public** lists.
 
