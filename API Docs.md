@@ -39,6 +39,8 @@ correct role(s) or permission(s).
     }
     ```
 
+---
+
 ## USER (_/api/session_)
 
 ### Get the Current User
@@ -217,6 +219,8 @@ user's information.
 
     ***
 
+---
+
 ## Spots (_/api/spots_)
 
 ### Get all Spots
@@ -224,6 +228,8 @@ user's information.
 ### Create a new Spot
 ### Update a Spot by Spot ID
 ### Delete a Spot by Spot ID
+
+---
 
 ## Reviews (_/api/reviews_)
 
@@ -233,6 +239,8 @@ user's information.
 ### Update a Review by Review ID
 ### Delete a Review by Review ID
 
+---
+
 ## Favorites (_/api/favorites_)
 
 ### Get all Favorites
@@ -241,3 +249,42 @@ user's information.
 ### Create a new Favorite
 ### Update a Favorite by Favorite ID
 ### Delete a Favorite by Favorite ID
+
+---
+
+## Groups (_/api/groups_)
+
+### Get all Groups
+### Get Groups by User ID
+### Get Group by Group ID
+### Create a new Group
+### Update a Group by Group ID
+### Delete a Group by Group ID
+
+---
+
+## Images (_/api/images_)
+
+### Get all Images
+
+### Get Images by User ID
+### Get Images by Spot ID
+### Get Images by Group ID
+
+### Create a new Image
+### Update a Image by Image ID
+### Delete a Image by Image ID
+
+---
+
+## Videos (_/api/videos_)
+
+### Get all Videos
+
+### Get Videos by User ID
+### Get Videos by Spot ID
+### Get Videos by Group ID
+
+### Create a new Video
+### Update a Video by Video ID
+### Delete a Video by Video ID
