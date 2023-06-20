@@ -241,43 +241,43 @@ Returns all Spots
 
     ```json
     {
-        "Spots": {
+      "Spots": {
+        {1:{
+          "id": 1,
+          "name": "race field",
+          "desc": "a nice field",
+          "lat": 00.000,
+          "long":00.000,
+          "address":,
+          "type":"race",
+          "owner":1,
+          "status":"active",
+          "preview_img":{
             {1:{
-                "id": 1,
-                "name": "race field",
-                "desc": "a nice field",
-                "lat": 00.000,
-                "long":00.000,
-                "address":,
-                "type":"race",
-                "owner":1,
-                "status":"active",
-                "preview_img":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        }
-                    }
-                }
-            },
-            2:{
-                "id": 2,
-                "name": "local park",
-                "desc": "a quiet park",
-                "lat": 00.000,
-                "long":00.000,
-                "address":,
-                "type":"park",
-                "owner":1,
-                "status":"active",
-                "preview_img":{
-                    {3:{
-                        "id":3,
-                        "url":"photo.com"
-                        }
-                    }
-                }
+                "id":1,
+                "url":"photo.com"
+              }
             }
+          }
+          },
+          2:{
+            "id": 2,
+            "name": "local park",
+            "desc": "a quiet park",
+            "lat": 00.000,
+            "long":00.000,
+            "address":,
+            "type":"park",
+            "owner":1,
+            "status":"active",
+            "preview_img":{
+              {3:{
+                  "id":3,
+                  "url":"photo.com"
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -301,44 +301,43 @@ Returns all spots specified by User ID
 
     ```json
     {
-
-        "UserSpots": {
+      "UserSpots": {
+        {1:{
+          "id": 1,
+          "name": "race field",
+          "desc": "a nice field",
+          "lat": 00.000,
+          "long":00.000,
+          "address":,
+          "type":"race",
+          "owner":1,
+          "status":"active",
+          "preview_img":{
             {1:{
-                "id": 1,
-                "name": "race field",
-                "desc": "a nice field",
-                "lat": 00.000,
-                "long":00.000,
-                "address":,
-                "type":"race",
-                "owner":1,
-                "status":"active",
-                "preview_img":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        }
-                    }
-                }
-            },
-            2:{
-                "id": 2,
-                "name": "local park",
-                "desc": "a quiet park",
-                "lat": 00.000,
-                "long":00.000,
-                "address":,
-                "type":"park",
-                "owner":1,
-                "status":"active",
-                "preview_img":{
-                    {3:{
-                        "id":3,
-                        "url":"photo.com"
-                        }
-                    }
-                }
+              "id":1,
+              "url":"photo.com"
+              }
             }
+          }
+          },
+          2:{
+            "id": 2,
+            "name": "local park",
+            "desc": "a quiet park",
+            "lat": 00.000,
+            "long":00.000,
+            "address":,
+            "type":"park",
+            "owner":1,
+            "status":"active",
+            "preview_img":{
+              {3:{
+                "id":3,
+                "url":"photo.com"
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -374,33 +373,33 @@ Returns the details of a Spot by specified Spot ID
 
     ```json
     {
-        "id": 1,
-        "name": "race field",
-        "desc": "a nice field",
-        "lat": 00.000,
-        "long":00.000,
-        "address":,
-        "type":"race",
-        "owner":1,
-        "status":"active",
-        "preview_img":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        }
-                    }
-                },
-        "SpotImages":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        },
-                    2:{
-                        "id":2,
-                        "url":"photo.com"
-                    }
-                    }
-                },
+      "id": 1,
+      "name": "race field",
+      "desc": "a nice field",
+      "lat": 00.000,
+      "long":00.000,
+      "address":,
+      "type":"race",
+      "owner":1,
+      "status":"active",
+      "preview_img":{
+        {1:{
+            "id":1,
+            "url":"photo.com"
+          }
+        }
+      },
+      "SpotImages":{
+        {1:{
+            "id":1,
+            "url":"photo.com"
+          },
+          2:{
+            "id":2,
+            "url":"photo.com"
+          }
+        }
+      },
     }
     ```
 
@@ -431,15 +430,15 @@ Creates and returns new Spot
 
   ```json
     {
-        "name": "race field",
-        "desc": "a nice field",
-        "lat": 00.000,
-        "long":00.000,
-        "address":,
-        "type":"race",
-        "owner":1,
-        "status":"active",
-        "preview_img":"photo.com"
+      "name": "race field",
+      "desc": "a nice field",
+      "lat": 00.000,
+      "long":00.000,
+      "address":,
+      "type":"race",
+      "owner":1,
+      "status":"active",
+      "preview_img":"photo.com"
     }
 
   ```
@@ -453,29 +452,29 @@ Creates and returns new Spot
 
     ```json
     {
-        "id": 1,
-        "name": "race field",
-        "desc": "a nice field",
-        "lat": 00.000,
-        "long":00.000,
-        "address":,
-        "type":"race",
-        "owner":1,
-        "status":"active",
-        "preview_img":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        }
-                    }
-                },
-        "SpotImages":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        }
-                    }
-                }
+      "id": 1,
+      "name": "race field",
+      "desc": "a nice field",
+      "lat": 00.000,
+      "long":00.000,
+      "address":,
+      "type":"race",
+      "owner":1,
+      "status":"active",
+      "preview_img":{
+        {1:{
+          "id":1,
+          "url":"photo.com"
+          }
+        }
+      },
+      "SpotImages":{
+        {1:{
+          "id":1,
+          "url":"photo.com"
+          }
+        }
+      }
     }
     ```
 
@@ -497,6 +496,7 @@ Creates and returns new Spot
 Updates the details of a Spot by specified Spot ID
 
 - Require Authentication: true
+- Require Authorization: true
 - Request
 
   - Method: PUT
@@ -507,15 +507,15 @@ Updates the details of a Spot by specified Spot ID
 
   ```json
     {
-        "name": "race field",
-        "desc": "a nice field",
-        "lat": 00.000,
-        "long":00.000,
-        "address":,
-        "type":"race",
-        "owner":1,
-        "status":"active",
-        "preview_img":"photo.com"
+      "name": "race field",
+      "desc": "a nice field",
+      "lat": 00.000,
+      "long":00.000,
+      "address":,
+      "type":"race",
+      "owner":1,
+      "status":"active",
+      "preview_img":"photo.com"
     }
 
   ```
@@ -529,32 +529,34 @@ Updates the details of a Spot by specified Spot ID
 
     ```json
     {
-        "id": 1,
-        "name": "race field",
-        "desc": "a nice field",
-        "lat": 00.000,
-        "long":00.000,
-        "address":,
-        "type":"race",
-        "owner":1,
-        "status":"active",
-        "preview_img":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        }
-                    }
-                },
-        "SpotImages":{
-                    {1:{
-                        "id":1,
-                        "url":"photo.com"
-                        }
-                    }
-                }
+      "id": 1,
+      "name": "race field",
+      "desc": "a nice field",
+      "lat": 00.000,
+      "long":00.000,
+      "address":,
+      "type":"race",
+      "owner":1,
+      "status":"active",
+      "preview_img":{
+        {1:{
+            "id":1,
+            "url":"photo.com"
+            }
+        }
+      },
+      "SpotImages":{
+        {1:{
+          "id":1,
+          "url":"photo.com"
+          }
+        }
+      }
     }
     ```
+
 - Error response: Couldn't find a Spot with the specified id
+
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -581,19 +583,288 @@ Updates the details of a Spot by specified Spot ID
 
 ### Delete a Spot by Spot ID
 
+Delete a Spot by specified Spot ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/spots/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Spot with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Spot couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ---
 
 ## Reviews (_/api/reviews_)
 
 ### Get Reviews by Spot ID
 
+Returns all reviews specified by Spot ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/reviews/spot/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "SpotReviews": {
+        {1:{
+            "id": 1,
+            "reviewer": 1,
+            "spot_id": 1,
+            "review": "Nice field"
+          },
+          2:{
+            "id": 2,
+            "reviewer": 1,
+            "spot_id": 1,
+            "review": "A quiet place to fly"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Spot with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Spot couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ### Get a Review by Review ID
+
+Returns the details of a Review by specified Review ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/reviews/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "reviewer": 1,
+      "spot_id": 1,
+      "review": "Nice field"
+    }
+    ```
+
+- Error response: Couldn't find a Review with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Review couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Create a new Review
 
+Creates and returns new Review
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/reviews/create
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "reviewer": 1,
+      "spot_id": 1,
+      "review": "Nice field"
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "reviewer": 1,
+      "spot_id": 1,
+      "review": "Nice field"
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
 ### Update a Review by Review ID
 
+Updates the details of a Review by specified Review ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: PUT
+  - URL: /api/reviews/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "reviewer": 1,
+    "spot_id": 1,
+    "review": "Nice field"
+  }
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "reviewer": 1,
+      "spot_id": 1,
+      "review": "Nice field"
+    }
+    ```
+
+- Error response: Couldn't find a Review with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Review couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
 ### Delete a Review by Review ID
+
+Delete a Review by specified Review ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/reviews/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Review with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Review couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ---
 
@@ -601,15 +872,407 @@ Updates the details of a Spot by specified Spot ID
 
 ### Get all Favorites
 
+Returns all public Favorites
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/favorites
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Favorites": {
+        {1:{
+          "id": 1,
+          "name": "Fav fields",
+          "desc": "A list of my best fields",
+          "visibility":true,
+          "owner":{
+            "id": 1,
+            "username": "pilot",
+            "callsign": "coolbeanns",
+            "profile_img": "photo.com"
+            },
+          "Spots":{
+            {1:{
+                  "id": 1,
+                  "name": "race field",
+                  "desc": "a nice field",
+                  "preview_img":{
+                      {1:{
+                          "id":1,
+                          "url":"photo.com"
+                          }
+                      }
+                  }
+                },
+              2:{
+                  "id": 2,
+                  "name": "local park",
+                  "desc": "a quiet park",
+                  "preview_img":{
+                      {3:{
+                          "id":3,
+                          "url":"photo.com"
+                          }
+                      }
+                  }
+                }
+              }
+            }
+          },
+        2:{
+          "id": 2,
+          "name": "Fav parks",
+          "desc": "My favorite local parks",
+          "visibility":true,
+          "owner":{
+            "id": 1,
+            "username": "pilot",
+            "callsign": "coolbeanns",
+            "profile_img": "photo.com"
+          },
+          "Spots":{
+            {1:{
+                  "id": 1,
+                  "name": "race field",
+                  "desc": "a nice field",
+                  "preview_img":{
+                      {1:{
+                          "id":1,
+                          "url":"photo.com"
+                          }
+                      }
+                  }
+                },
+              2:{
+                  "id": 2,
+                  "name": "local park",
+                  "desc": "a quiet park",
+                  "preview_img":{
+                      {3:{
+                          "id":3,
+                          "url":"photo.com"
+                          }
+                      }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    ```
+
 ### Get Favorites by User ID
+
+Returns all public Favorites specified by User ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/favorites/user/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "UserFavorites": {
+        {1:{
+          "id": 1,
+          "name": "Fav fields",
+          "desc": "A list of my best fields",
+          "visibility":true,
+          "owner":{
+            "id": 1,
+            "username": "pilot",
+            "callsign": "coolbeanns",
+            "profile_img": "photo.com"
+            },
+          "Spots":{
+            {1:{
+                  "id": 1,
+                  "name": "race field",
+                  "desc": "a nice field",
+                  "preview_img":{
+                      {1:{
+                          "id":1,
+                          "url":"photo.com"
+                          }
+                      }
+                  }
+                },
+              2:{
+                  "id": 2,
+                  "name": "local park",
+                  "desc": "a quiet park",
+                  "preview_img":{
+                      {3:{
+                          "id":3,
+                          "url":"photo.com"
+                          }
+                      }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a User with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Get a Favorite by Favorite ID
 
+Returns the details of a public Favorite by specified Favorite ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/favorites/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Fav fields",
+      "desc": "A list of my best fields",
+      "visibility":true,
+      "owner":{
+        "id": 1,
+        "username": "pilot",
+        "callsign": "coolbeanns",
+        "profile_img": "photo.com"
+        },
+      "Spots":{
+        {1:{
+              "id": 1,
+              "name": "race field",
+              "desc": "a nice field",
+              "preview_img":{
+                  {1:{
+                      "id":1,
+                      "url":"photo.com"
+                      }
+                  }
+              }
+            },
+          2:{
+              "id": 2,
+              "name": "local park",
+              "desc": "a quiet park",
+              "preview_img":{
+                  {3:{
+                      "id":3,
+                      "url":"photo.com"
+                      }
+                  }
+              }
+            }
+          }
+        }
+      }
+    ```
+
+- Error response: Couldn't find a Favorite with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Favorites couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ### Create a new Favorite
+
+Creates and returns new Favorite
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/favorites/create
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "name": "Fav fields",
+    "desc": "A list of my best fields",
+    "visibility": true
+  }
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Fav fields",
+      "desc": "A list of my best fields",
+      "visibility": true
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
 
 ### Update a Favorite by Favorite ID
 
+Updates the details of a Favorite by specified Favorite ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: PUT
+  - URL: /api/favorites/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "id":1,
+    "name": "Fav fields",
+    "desc": "A list of my best fields",
+    "visibility": true
+  }
+
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id":1,
+      "name": "Fav fields",
+      "desc": "A list of my best fields",
+      "visibility": true
+    }
+    ```
+
+- Error response: Couldn't find a Favorite with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Favorites couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
 ### Delete a Favorite by Favorite ID
+
+Delete a Favorite by specified Favorite ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/favorites/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Favorite with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Favorites couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ---
 
@@ -617,15 +1280,350 @@ Updates the details of a Spot by specified Spot ID
 
 ### Get all Groups
 
+Returns all public Groups
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/groups
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Groups": {
+        {1:{
+          "id": 1,
+          "name": "Racers",
+          "desc": "a group of racers",
+          "visibility": true,
+          "type":"race",
+          "owner":1,
+          "preview_img":{
+            {1:{
+                "id":1,
+                "url":"photo.com"
+              }
+            }
+          }
+          },
+          2:{
+            "id": 2,
+            "name": "Freestylers",
+            "desc": "a group of freestyle pilots",
+            "visibility": true,
+            "type":"freestyle",
+            "owner":1, 
+            "preview_img":{
+              {3:{
+                  "id":3,
+                  "url":"photo.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    ```
+
 ### Get Groups by User ID
+
+Returns all Groups specified by User ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/groups/user/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "UserSpots": {
+        {1:{
+          "id": 1,
+          "name": "Racers",
+          "desc": "a group of racers",
+          "visibility": true,
+          "type":"race",
+          "owner":1,
+          "preview_img":{
+            {1:{
+                "id":1,
+                "url":"photo.com"
+              }
+            }
+          }
+          },
+          2:{
+            "id": 2,
+            "name": "Freestylers",
+            "desc": "a group of freestyle pilots",
+            "visibility": true,
+            "type":"freestyle",
+            "owner":1, 
+            "preview_img":{
+              {3:{
+                  "id":3,
+                  "url":"photo.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a User with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Get a Group by Group ID
 
+Returns the details of a Group by specified Group ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/groups/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Racers",
+      "desc": "a group of racers",
+      "visibility": true,
+      "type":"race",
+      "owner":1,
+      "preview_img":{
+        {1:{
+            "id":1,
+            "url":"photo.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Group with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Group couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ### Create a new Group
+
+Creates and returns new Group
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/groups/create
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+    {
+      "name": "Racers",
+      "desc": "a group of racers",
+      "visibility": true,
+      "type":"race",
+      "owner":1,
+      "preview_img":"photo.com"
+    }
+
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Racers",
+      "desc": "a group of racers",
+      "visibility": true,
+      "type":"race",
+      "owner":1,
+      "preview_img":{
+        {1:{
+            "id":1,
+            "url":"photo.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
 
 ### Update a Group by Group ID
 
+Updates the details of a Group by specified Group ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: PUT
+  - URL: /api/groups/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+    {
+      "name": "Racers",
+      "desc": "a group of racers",
+      "visibility": true,
+      "type":"race",
+      "owner":1,
+      "preview_img":"photo.com"
+    }
+
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Racers",
+      "desc": "a group of racers",
+      "visibility": true,
+      "type":"race",
+      "owner":1,
+      "preview_img":{
+        {1:{
+            "id":1,
+            "url":"photo.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Group with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Group couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
 ### Delete a Group by Group ID
+
+Delete a Group by specified Group ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/groups/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Group with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Group couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ---
 
@@ -663,6 +1661,3 @@ Updates the details of a Spot by specified Spot ID
 
 ### Delete a Video by Video ID
 
-```
-
-```
