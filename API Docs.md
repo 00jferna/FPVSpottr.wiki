@@ -1183,12 +1183,11 @@ Updates the details of a Favorite by specified Favorite ID
 
   ```json
   {
-    "id":1,
+    "id": 1,
     "name": "Fav fields",
     "desc": "A list of my best fields",
     "visibility": true
   }
-
   ```
 
 - Successful Response
@@ -1200,7 +1199,7 @@ Updates the details of a Favorite by specified Favorite ID
 
     ```json
     {
-      "id":1,
+      "id": 1,
       "name": "Fav fields",
       "desc": "A list of my best fields",
       "visibility": true
@@ -1318,7 +1317,7 @@ Returns all public Groups
             "desc": "a group of freestyle pilots",
             "visibility": true,
             "type":"freestyle",
-            "owner":1, 
+            "owner":1,
             "preview_img":{
               {3:{
                   "id":3,
@@ -1372,7 +1371,7 @@ Returns all Groups specified by User ID
             "desc": "a group of freestyle pilots",
             "visibility": true,
             "type":"freestyle",
-            "owner":1, 
+            "owner":1,
             "preview_img":{
               {3:{
                   "id":3,
@@ -1458,15 +1457,14 @@ Creates and returns new Group
   - Body:
 
   ```json
-    {
-      "name": "Racers",
-      "desc": "a group of racers",
-      "visibility": true,
-      "type":"race",
-      "owner":1,
-      "preview_img":"photo.com"
-    }
-
+  {
+    "name": "Racers",
+    "desc": "a group of racers",
+    "visibility": true,
+    "type": "race",
+    "owner": 1,
+    "preview_img": "photo.com"
+  }
   ```
 
 - Successful Response
@@ -1522,15 +1520,14 @@ Updates the details of a Group by specified Group ID
   - Body:
 
   ```json
-    {
-      "name": "Racers",
-      "desc": "a group of racers",
-      "visibility": true,
-      "type":"race",
-      "owner":1,
-      "preview_img":"photo.com"
-    }
-
+  {
+    "name": "Racers",
+    "desc": "a group of racers",
+    "visibility": true,
+    "type": "race",
+    "owner": 1,
+    "preview_img": "photo.com"
+  }
   ```
 
 - Successful Response
@@ -1629,35 +1626,590 @@ Delete a Group by specified Group ID
 
 ## Images (_/api/images_)
 
-### Get all Images
-
 ### Get Images by User ID
+
+Returns all Images specified by User ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/images/user/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "UserImages": {
+        {1:{
+          "id":1,
+          "url":"photo.com"
+          }
+        3:{
+          "id":3,
+          "url":"photo.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a User with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Get Images by Spot ID
 
+Returns all Images specified by Spot ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/images/spot/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "SpotImages": {
+        {1:{
+          "id":1,
+          "url":"photo.com"
+          }
+        3:{
+          "id":3,
+          "url":"photo.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Spot with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Spot couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ### Get Images by Group ID
+
+Returns all Images specified by Group ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/images/group/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "GroupImages": {
+        {1:{
+          "id":1,
+          "url":"photo.com"
+          }
+        3:{
+          "id":3,
+          "url":"photo.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Group with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Group couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Create a new Image
 
+Creates and returns new Image
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/images/create
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "url": "photo.com",
+    "user_id": 1,
+    "spot_id": 1,
+    "group_id": 1
+  }
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "url": "photo.com",
+      "user_id": 1,
+      "spot_id": 1,
+      "group_id": 1
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
 ### Update a Image by Image ID
 
+Updates the details of a Image by specified Image ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: PUT
+  - URL: /api/images/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "id": 1,
+    "url": "photo.com",
+    "user_id": 1,
+    "spot_id": 1,
+    "group_id": 1
+  }
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "id": 1,
+    "url": "photo.com",
+    "user_id": 1,
+    "spot_id": 1,
+    "group_id": 1
+  }
+  ```
+
+- Error response: Couldn't find a Image with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Image couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
 ### Delete a Image by Image ID
+
+Delete a Image by specified Image ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/images/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Image with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Image couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ---
 
 ## Videos (_/api/videos_)
 
-### Get all Videos
-
 ### Get Videos by User ID
+
+Returns all Videos specified by User ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/videos/user/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "UserVideos": {
+        {1:{
+          "id":1,
+          "url":"video.com"
+          }
+        3:{
+          "id":3,
+          "url":"video.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a User with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Get Videos by Spot ID
 
+Returns all Videos specified by Spot ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/videos/spot/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "SpotVideos": {
+        {1:{
+          "id":1,
+          "url":"video.com"
+          }
+        3:{
+          "id":3,
+          "url":"video.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Spot with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Spot couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ### Get Videos by Group ID
+
+Returns all Videos specified by Group ID
+
+- Require Authentication: false
+- Request
+  - Method: GET
+  - URL: /api/videos/group/:id
+  - Body: none
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "GroupVideos": {
+        {1:{
+          "id":1,
+          "url":"video.com"
+          }
+        3:{
+          "id":3,
+          "url":"video.com"
+          }
+        }
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Group with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Group couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Create a new Video
 
+Creates and returns new Video
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/videos/create
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "url": "video.com",
+    "user_id": 1,
+    "spot_id": 1,
+    "group_id": 1
+  }
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "url": "video.com",
+      "user_id": 1,
+      "spot_id": 1,
+      "group_id": 1
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
 ### Update a Video by Video ID
+
+Updates the details of a Video by specified Video ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: PUT
+  - URL: /api/videos/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "id": 1,
+    "url": "video.com",
+    "user_id": 1,
+    "spot_id": 1,
+    "group_id": 1
+  }
+  ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+    "id": 1,
+    "url": "video.com",
+    "user_id": 1,
+    "spot_id": 1,
+    "group_id": 1
+  }
+  ```
+
+- Error response: Couldn't find a Video with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Video couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
 
 ### Delete a Video by Video ID
 
+Delete a Image by specified Video ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/videos/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Video with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Video couldn't be found",
+      "statusCode": 404
+    }
+    ```
