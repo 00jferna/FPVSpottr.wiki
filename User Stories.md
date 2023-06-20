@@ -8,9 +8,9 @@
 
 ## Spots
 
-- As an _unregistered user_, I want to be able veiw and search spots.
+- As an _unregistered user_, I want to be able view and search spots.
   - I want to be able to filter spots by type.
-- As a _registered user_, I want to be able to veiw and search, create, edit, delete spots.
+- As a _registered user_, I want to be able to view and search, create, edit, delete spots.
   - I want to be able to filter spots by type.
   - I want to be able to create a spot via form.
   - I want to be able to edit spots that which I created.
@@ -23,7 +23,7 @@
 ## Reviews
 
 - As an _unregistered user_, I want to be able to view spot reviews.
-- As a _registered user_, I want to be able to veiw and search, create, edit, delete spot reviews.
+- As a _registered user_, I want to be able to view and search, create, edit, delete spot reviews.
   - I want to be able to create a spot review.
   - I want to be able to edit a spot review that which I created.
   - I want to be able to delete a spot review that which I created.
@@ -32,7 +32,7 @@
 ## Favorites Lists
 
 - As an _unregistered user_, I want to be able to view and search _public favorites lists_.
-- As a _registered user_, I want to be able to veiw and search, create, edit, delete _public favorites lists_.
+- As a _registered user_, I want to be able to view and search, create, edit, delete _public favorites lists_.
   - I want to be able to create a favorites list.
     - I want to be able to flag favorites lists that which I created as either _public_ or _private_.
   - I want to be able to edit a favorites list that which I created.
@@ -42,7 +42,7 @@
 
 - As an _unregistered user_, I want to be able to view and search _public groups_.
   - I want to be able to filter _public groups_ by type.
-- As a _registered user_, I want to be able to login via form.
+- As a _registered user_, I want to be able to  view and search, create, edit, delete _public groups_.
   - I want to be able to create a group.
     - I want to be able to flag group that which I created as either _public_ or _private_.
   - I want to be able to edit a group that which I created or am a _privileged member_.
