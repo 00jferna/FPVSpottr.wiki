@@ -50,5 +50,3 @@
   - I want to be able to edit videos/images of groups that which I created or am a _privileged member_.
   - I want to be able to delete videos/images of groups that which I created or am a _privileged member_.
   - I want to be able to delete a group that which I created.
-
-## Features
