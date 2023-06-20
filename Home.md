@@ -7,3 +7,5 @@ Welcome to the FPVSpottr wiki!
 [User Stories](./User%20Stories)
 
 [API Documentation](./API%20Docs)
+
+[Wireframes]()
