@@ -1,1 +1,1 @@
-![Diagram](https://github.com/00jferna/FPVSpottr/blob/main/FPVSpottr.png)
+![Diagram](https://github.com/00jferna/FPVSpottr/blob/main/Docs/FPVSpottr.png)
