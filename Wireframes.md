@@ -20,7 +20,7 @@
 ![spotdetials](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Spot%20Page.png)
 
 ## Review Modal
-![reviewmodal](https://github.com/00jferna/FPVSpottr/blob/main/DocsWireFrames/Review%20Modal.png)
+![reviewmodal](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Review%20Modal.png)
 
 ## Favorites
 ![favorites](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Favorites%20List%20Page.png)
