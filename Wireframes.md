@@ -4,6 +4,12 @@
 ## Sign-in Modal
 ![login](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Sign-in%20Modal.png)
 
+## Sign-up Modal
+![signup](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Sign-up%20Modal.png)
+
+## User Page
+![user](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/User%20Page.png)
+
 ## Homepage - Registered User
 ![homepage](https://github.com/00jferna/FPVSpottr/blob/main/Docs//WireFrames/Landing%20Reg%20User.png)
 
@@ -33,3 +39,4 @@
 
 ## Group Modal
 ![groupmodal](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Group%20Modal.png)
+
