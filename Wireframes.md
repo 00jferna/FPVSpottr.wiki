@@ -6,3 +6,30 @@
 
 ## Homepage - Registered User
 ![homepage](https://github.com/00jferna/FPVSpottr/blob/main/Docs//WireFrames/Landing%20Reg%20User.png)
+
+## Spot Modal
+![spotmodal](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Spot%20Modal.png)
+
+## Spot Details
+![spotdetials](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Spot%20Page.png)
+
+## Review Modal
+![reviewmodal](../FPVSpottr/Docs/WireFrames/)
+
+## Favorites
+![favorites](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Favorites%20List%20Page.png)
+
+## Favorite Detail
+![favoritesdetail](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Favorites%20Page.png)
+
+## Favorite Modal
+![favoritesmodal](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Favorites%20Modal.png)
+
+## Groups
+![groups](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Groups%20List%20Page.png)
+
+## Group Details
+![groupdetails](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Group%20Page.png)
+
+## Group Modal
+![groupmodal](https://github.com/00jferna/FPVSpottr/blob/main/Docs/WireFrames/Group%20Modal.png)
