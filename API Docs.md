@@ -41,7 +41,7 @@ correct role(s) or permission(s).
 
 ---
 
-## USER (_/api/session_)
+## USER (_/api/auth & /api/users_ )
 
 ### Get the Current User
 
@@ -51,7 +51,7 @@ Returns the information about the current user that is logged in.
 - Request
 
   - Method: GET
-  - URL: /api/session
+  - URL: /api/auth
   - Body: none
 
 - Successful Response
@@ -77,11 +77,11 @@ Returns the information about the current user that is logged in.
 Logs in a current user with valid credentials and returns the current user's
 information.
 
-- Require Authentication: false
+- Require Authentication: true
 - Request
 
   - Method: POST
-  - URL: /api/session
+  - URL: /api/auth/login
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -140,6 +140,30 @@ information.
         "username": "Username is required",
         "password": "Password is required"
       }
+    }
+    ```
+
+### Log Out a User
+
+Logs out the current user.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/auth/logout
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "User logged out"
     }
     ```
 
