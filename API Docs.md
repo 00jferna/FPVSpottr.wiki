@@ -176,17 +176,17 @@ user's information.
 - Request
 
   - Method: POST
-  - URL: /api/users
+  - URL: /api/auth/signup
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
-      "id": 1,
       "username": "pilot",
       "callsign": "coolbeanns",
-      "email": "noone@somewhere.com"
+      "email": "noone@somewhere.com",
+      "password":"password"
     }
     ```
 
