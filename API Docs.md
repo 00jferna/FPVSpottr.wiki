@@ -186,7 +186,7 @@ user's information.
       "username": "pilot",
       "callsign": "coolbeanns",
       "email": "noone@somewhere.com",
-      "password":"password"
+      "password": "password"
     }
     ```
 
@@ -265,8 +265,8 @@ Returns all Spots
 
     ```json
     {
-      "Spots": {
-        {1:{
+      "Spots": [
+        {
           "id": 1,
           "name": "race field",
           "desc": "a nice field",
@@ -284,7 +284,7 @@ Returns all Spots
             }
           }
           },
-          2:{
+          {
             "id": 2,
             "name": "local park",
             "desc": "a quiet park",
@@ -301,9 +301,8 @@ Returns all Spots
                 }
               }
             }
-          }
         }
-      }
+      ]
     }
     ```
 
@@ -1207,7 +1206,6 @@ Updates the details of a Favorite by specified Favorite ID
 
   ```json
   {
-    "id": 1,
     "name": "Fav fields",
     "desc": "A list of my best fields",
     "visibility": true
@@ -1240,6 +1238,48 @@ Updates the details of a Favorite by specified Favorite ID
     {
       "message": "Favorites couldn't be found",
       "statusCode": 404
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {}
+    }
+    ```
+
+### Add a Spot to a Favorite
+
+Adds a Spot to a Favorite and returns the Favorite
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/favorites/:id/add
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Fav fields",
+      "desc": "A list of my best fields",
+      "visibility": true
     }
     ```
 
@@ -1293,6 +1333,47 @@ Delete a Favorite by specified Favorite ID
     ```json
     {
       "message": "Favorites couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Delete a Spot from a Favorite
+
+Delete a Spot from a Favorite by specified Favorite ID
+
+- Require Authentication: true
+- Require Authorization: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/favorites/spot/:id
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Favorite with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Spot/Favorite Combination couldn't be found",
       "statusCode": 404
     }
     ```
