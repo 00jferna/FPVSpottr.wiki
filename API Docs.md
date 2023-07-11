@@ -1262,7 +1262,7 @@ Adds a Spot to a Favorite and returns the Favorite
 - Request
 
   - Method: POST
-  - URL: /api/favorites/:id/add
+  - URL: /api/favorites/:id/add/:id
   - Headers:
     - Content-Type: application/json
   - Body: none
