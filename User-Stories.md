@@ -29,15 +29,6 @@
   - I want to be able to delete a spot review that which I created.
   - I want to be able to "Like" a spot review.
 
-## Favorites Lists
-
-- As an _unregistered user_, I want to be able to view and search _public favorites lists_.
-- As a _registered user_, I want to be able to view and search, create, edit, delete _public favorites lists_.
-  - I want to be able to create a favorites list.
-    - I want to be able to flag favorites lists that which I created as either _public_ or _private_.
-  - I want to be able to edit a favorites list that which I created.
-  - I want to be able to delete a favorites list that which I created.
-
 ## Groups
 
 - As an _unregistered user_, I want to be able to view and search _public groups_.
